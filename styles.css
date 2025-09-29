@@ -1,0 +1,28 @@
+body {
+    background-color: #c5c5c5;
+    color: #252525;
+}
+
+main {
+    max-width: 600px;
+    margin-left: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 90%;
+    letter-spacing: -2px;
+}
+
+h2 {
+    background-color: #252525;
+    color: #c5c5c5;
+    padding: 16px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 16px;
+    margin-bottom: 32px;
+}
